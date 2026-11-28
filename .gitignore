@@ -1,0 +1,9 @@
+bin
+obj
+*.layout
+*.depend
+*.cbp
+.vscode
+*.zip
+*.exe
+day1/linkedlist/LinkedList.cpp
