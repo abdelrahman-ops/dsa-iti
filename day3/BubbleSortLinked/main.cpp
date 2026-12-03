@@ -22,7 +22,6 @@ class LinkedList
     Node *head;
     Node *tail;
 
-    // Swaps two adjacent nodes a and b (where a->next == b) by relinking pointers
     void swapAdjacent(Node *a, Node *b)
     {
         Node *before = a->prev;
@@ -103,7 +102,7 @@ public:
             return;
 
         bool swapped;
-        Node *end = NULL; // right boundary of unsorted region
+        Node *end = NULL;
 
         do
         {
@@ -116,7 +115,6 @@ public:
                 {
                     swapAdjacent(current, current->next);
                     swapped = true;
-                    // current is now shifted one step forward after the swap
                 }
                 else
                 {
@@ -161,7 +159,6 @@ int main()
     cout << "Reverse (via prev): ";
     list1.displayReverse();
 
-    // Test already sorted
     LinkedList list2;
     list2.add(1);
     list2.add(2);
@@ -170,7 +167,6 @@ int main()
     cout << endl << "Already sorted    : ";
     list2.display();
 
-    // Test reverse sorted (2 elements)
     LinkedList list3;
     list3.add(99);
     list3.add(5);
@@ -178,7 +174,6 @@ int main()
     cout << "2 elements sorted : ";
     list3.display();
 
-    // Test single element & empty
     LinkedList list4;
     list4.add(7);
     list4.bubbleSort();
